@@ -94,6 +94,7 @@
 | [0383-ransom-note](https://github.com/Atharva1118/Leetcode-problems-solutions/tree/master/0383-ransom-note) |
 | [0389-find-the-difference](https://github.com/Atharva1118/Leetcode-problems-solutions/tree/master/0389-find-the-difference) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Atharva1118/Leetcode-problems-solutions/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
+| [0771-jewels-and-stones](https://github.com/Atharva1118/Leetcode-problems-solutions/tree/master/0771-jewels-and-stones) |
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/Atharva1118/Leetcode-problems-solutions/tree/master/1160-find-words-that-can-be-formed-by-characters) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/Atharva1118/Leetcode-problems-solutions/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1512-number-of-good-pairs](https://github.com/Atharva1118/Leetcode-problems-solutions/tree/master/1512-number-of-good-pairs) |
@@ -160,6 +161,7 @@
 | [0678-valid-parenthesis-string](https://github.com/Atharva1118/Leetcode-problems-solutions/tree/master/0678-valid-parenthesis-string) |
 | [0680-valid-palindrome-ii](https://github.com/Atharva1118/Leetcode-problems-solutions/tree/master/0680-valid-palindrome-ii) |
 | [0709-to-lower-case](https://github.com/Atharva1118/Leetcode-problems-solutions/tree/master/0709-to-lower-case) |
+| [0771-jewels-and-stones](https://github.com/Atharva1118/Leetcode-problems-solutions/tree/master/0771-jewels-and-stones) |
 | [0796-rotate-string](https://github.com/Atharva1118/Leetcode-problems-solutions/tree/master/0796-rotate-string) |
 | [0856-score-of-parentheses](https://github.com/Atharva1118/Leetcode-problems-solutions/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Atharva1118/Leetcode-problems-solutions/tree/master/0921-minimum-add-to-make-parentheses-valid) |
