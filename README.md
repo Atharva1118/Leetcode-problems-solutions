@@ -279,6 +279,7 @@
 | [0633-sum-of-square-numbers](https://github.com/Atharva1118/Leetcode-problems-solutions/tree/master/0633-sum-of-square-numbers) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/Atharva1118/Leetcode-problems-solutions/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Atharva1118/Leetcode-problems-solutions/tree/master/1295-find-numbers-with-even-number-of-digits) |
+| [1486-xor-operation-in-an-array](https://github.com/Atharva1118/Leetcode-problems-solutions/tree/master/1486-xor-operation-in-an-array) |
 | [1512-number-of-good-pairs](https://github.com/Atharva1118/Leetcode-problems-solutions/tree/master/1512-number-of-good-pairs) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/Atharva1118/Leetcode-problems-solutions/tree/master/1523-count-odd-numbers-in-an-interval-range) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Atharva1118/Leetcode-problems-solutions/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
@@ -317,6 +318,7 @@
 | [0342-power-of-four](https://github.com/Atharva1118/Leetcode-problems-solutions/tree/master/0342-power-of-four) |
 | [0371-sum-of-two-integers](https://github.com/Atharva1118/Leetcode-problems-solutions/tree/master/0371-sum-of-two-integers) |
 | [0389-find-the-difference](https://github.com/Atharva1118/Leetcode-problems-solutions/tree/master/0389-find-the-difference) |
+| [1486-xor-operation-in-an-array](https://github.com/Atharva1118/Leetcode-problems-solutions/tree/master/1486-xor-operation-in-an-array) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Atharva1118/Leetcode-problems-solutions/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/Atharva1118/Leetcode-problems-solutions/tree/master/3644-maximum-k-to-sort-a-permutation) |
 ## Quicksort
