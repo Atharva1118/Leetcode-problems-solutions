@@ -86,6 +86,7 @@
 | [0141-linked-list-cycle](https://github.com/Atharva1118/Leetcode-problems-solutions/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Atharva1118/Leetcode-problems-solutions/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Atharva1118/Leetcode-problems-solutions/tree/master/0160-intersection-of-two-linked-lists) |
+| [0202-happy-number](https://github.com/Atharva1118/Leetcode-problems-solutions/tree/master/0202-happy-number) |
 | [0217-contains-duplicate](https://github.com/Atharva1118/Leetcode-problems-solutions/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/Atharva1118/Leetcode-problems-solutions/tree/master/0268-missing-number) |
 | [0290-word-pattern](https://github.com/Atharva1118/Leetcode-problems-solutions/tree/master/0290-word-pattern) |
@@ -122,6 +123,7 @@
 | [0160-intersection-of-two-linked-lists](https://github.com/Atharva1118/Leetcode-problems-solutions/tree/master/0160-intersection-of-two-linked-lists) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Atharva1118/Leetcode-problems-solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/Atharva1118/Leetcode-problems-solutions/tree/master/0189-rotate-array) |
+| [0202-happy-number](https://github.com/Atharva1118/Leetcode-problems-solutions/tree/master/0202-happy-number) |
 | [0234-palindrome-linked-list](https://github.com/Atharva1118/Leetcode-problems-solutions/tree/master/0234-palindrome-linked-list) |
 | [0283-move-zeroes](https://github.com/Atharva1118/Leetcode-problems-solutions/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/Atharva1118/Leetcode-problems-solutions/tree/master/0344-reverse-string) |
@@ -271,6 +273,7 @@
 | [0069-sqrtx](https://github.com/Atharva1118/Leetcode-problems-solutions/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/Atharva1118/Leetcode-problems-solutions/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/Atharva1118/Leetcode-problems-solutions/tree/master/0189-rotate-array) |
+| [0202-happy-number](https://github.com/Atharva1118/Leetcode-problems-solutions/tree/master/0202-happy-number) |
 | [0263-ugly-number](https://github.com/Atharva1118/Leetcode-problems-solutions/tree/master/0263-ugly-number) |
 | [0268-missing-number](https://github.com/Atharva1118/Leetcode-problems-solutions/tree/master/0268-missing-number) |
 | [0326-power-of-three](https://github.com/Atharva1118/Leetcode-problems-solutions/tree/master/0326-power-of-three) |
@@ -450,6 +453,7 @@
 | ------- |
 | [0141-linked-list-cycle](https://github.com/Atharva1118/Leetcode-problems-solutions/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Atharva1118/Leetcode-problems-solutions/tree/master/0142-linked-list-cycle-ii) |
+| [0202-happy-number](https://github.com/Atharva1118/Leetcode-problems-solutions/tree/master/0202-happy-number) |
 ## Memoization
 |  |
 | ------- |
